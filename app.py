@@ -1,5 +1,5 @@
 """REST API: принимает запросы и вызывает методы класса Shop."""
-
+import sys
 import json
 import os
 from pathlib import Path
