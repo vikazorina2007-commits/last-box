@@ -47,5 +47,5 @@ curl -i http://127.0.0.1:8000/state
 
 ## GitHub Actions
 
-- Запуск с ошибкой: ВСТАВИТЬ_ССЫЛКУ
-- Запуск после исправления: ВСТАВИТЬ_ССЫЛКУ
+- Запуск с ошибкой: https://github.com/vikazorina2007-commits/last-box/actions/runs/49157351209/job/151217872249?pr=1
+- Запуск после исправления: https://github.com/vikazorina2007-commits/last-box/actions/runs/49157738692/job/151219119194?pr=1
